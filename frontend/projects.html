@@ -23,11 +23,11 @@
   </div>
 
   <header class="inner-hero projects-hero premium-project-hero">
-    <nav class="nav-wrap">
+    <nav class="nav-wrap" aria-label="Primary">
       <div class="nav inner-nav">
         <a class="logo logo-image" href="./index.html"><img src="./public/logo.png" alt="Mushani Associate" /></a>
-        <div class="nav-links"><a href="./index.html">Home</a><a href="./about.html">About Us</a><a class="active" href="./projects.html">Projects</a><a href="./services.html">Services</a><a href="./contact.html">Contact Us</a></div>
-        
+        <div class="nav-links"><a href="./index.html">Home</a><a href="./about.html">About Us</a><a class="active" href="./projects.html" aria-current="page">Projects</a><a href="./services.html">Services</a><a href="./contact.html">Contact Us</a></div>
+        <button class="nav-mobile-trigger" type="button" data-drawer-open aria-controls="side-drawer" aria-expanded="false" aria-label="Open navigation menu"><i data-lucide="menu" aria-hidden="true"></i><span>Menu</span></button>
       </div>
     </nav>
     <div class="inner-hero-copy project-hero-copy">
@@ -144,6 +144,39 @@
     <p class="copyright">© 2026 Mushani Associate. All rights reserved.</p>
   </footer>
 
+  <aside class="side-dock" aria-label="Floating site navigation">
+    <div class="side-dock-head">
+      <button class="side-dock-top" type="button" aria-label="Back to top" title="Back to top"><svg class="side-dock-ring" viewBox="0 0 36 36" aria-hidden="true"><circle class="side-dock-ring-track" cx="18" cy="18" r="15.9"></circle><circle class="side-dock-ring-fill" cx="18" cy="18" r="15.9"></circle></svg><span class="side-dock-monogram">MA</span><i class="side-dock-arrow" data-lucide="arrow-up" aria-hidden="true"></i></button>
+      <div class="side-dock-meta"><strong>Mushani</strong><span>Scroll · 0%</span></div>
+      <button class="side-dock-collapse" type="button" aria-expanded="true" aria-label="Collapse side navigation" title="Collapse / expand menu"><i data-lucide="chevrons-left" aria-hidden="true"></i></button>
+    </div>
+    <nav aria-label="Quick navigation">
+      <ul class="side-dock-links">
+        <li class="side-dock-indicator" aria-hidden="true"></li>
+        <li><a class="side-dock-link" href="./index.html"><span class="side-dock-icon"><i data-lucide="home" aria-hidden="true"></i></span><span class="side-dock-label">Home</span><i class="side-dock-chevron" data-lucide="chevron-right" aria-hidden="true"></i></a></li>
+        <li><a class="side-dock-link" href="./about.html"><span class="side-dock-icon"><i data-lucide="building-2" aria-hidden="true"></i></span><span class="side-dock-label">About Us</span><i class="side-dock-chevron" data-lucide="chevron-right" aria-hidden="true"></i></a></li>
+        <li><a class="side-dock-link active" href="./projects.html" aria-current="page"><span class="side-dock-icon"><i data-lucide="compass" aria-hidden="true"></i></span><span class="side-dock-label">Projects</span><i class="side-dock-chevron" data-lucide="chevron-right" aria-hidden="true"></i></a></li>
+        <li><a class="side-dock-link" href="./services.html"><span class="side-dock-icon"><i data-lucide="shield-check" aria-hidden="true"></i></span><span class="side-dock-label">Services</span><i class="side-dock-chevron" data-lucide="chevron-right" aria-hidden="true"></i></a></li>
+        <li><a class="side-dock-link" href="./contact.html"><span class="side-dock-icon"><i data-lucide="mail" aria-hidden="true"></i></span><span class="side-dock-label">Contact Us</span><i class="side-dock-chevron" data-lucide="chevron-right" aria-hidden="true"></i></a></li>
+      </ul>
+    </nav>
+    <div class="side-dock-cta"><a href="./contact.html#enquiry"><span>Apply Now</span><i data-lucide="arrow-up-right" aria-hidden="true"></i></a></div>
+  </aside>
+  <button class="side-dock-fab" type="button" data-drawer-open aria-controls="side-drawer" aria-expanded="false" aria-label="Open navigation menu"><i data-lucide="menu" aria-hidden="true"></i><span>Menu</span></button>
+  <div class="side-drawer-backdrop" aria-hidden="true"></div>
+  <aside class="side-drawer" id="side-drawer" aria-label="Site navigation drawer" aria-hidden="true">
+    <div class="side-drawer-head"><a class="side-drawer-brand" href="./index.html"><img src="./public/logo.png" alt="Mushani Associate" /></a><button class="side-drawer-close" type="button" aria-label="Close navigation menu"><i data-lucide="x" aria-hidden="true"></i></button></div>
+    <nav aria-label="Mobile navigation">
+      <ul class="side-drawer-links">
+        <li><a href="./index.html"><i data-lucide="home" aria-hidden="true"></i><span>Home</span></a></li>
+        <li><a href="./about.html"><i data-lucide="building-2" aria-hidden="true"></i><span>About Us</span></a></li>
+        <li><a class="active" href="./projects.html" aria-current="page"><i data-lucide="compass" aria-hidden="true"></i><span>Projects</span></a></li>
+        <li><a href="./services.html"><i data-lucide="shield-check" aria-hidden="true"></i><span>Services</span></a></li>
+        <li><a href="./contact.html"><i data-lucide="mail" aria-hidden="true"></i><span>Contact Us</span></a></li>
+      </ul>
+    </nav>
+    <div class="side-drawer-footer"><a class="side-drawer-cta" href="./contact.html#enquiry"><span>Apply Now</span><i data-lucide="arrow-up-right" aria-hidden="true"></i></a><div class="side-drawer-info">Kedy Office, Clare Road, Byculla (E), Mumbai - 400027 · +91 97734 07786</div></div>
+  </aside>
   <div class="floating-actions"><a class="whatsapp" href="https://wa.me/919773407786" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a><a class="phone" href="tel:+919773407786" aria-label="Call"><i data-lucide="phone"></i></a><a class="email" href="mailto:smdesign2011@gmail.com" aria-label="Email"><i data-lucide="mail"></i><span>smdesign2011@gmail.com</span></a></div>
   <script src="https://unpkg.com/lucide@latest"></script>
   <script src="./script.js"></script>
